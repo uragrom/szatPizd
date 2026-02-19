@@ -1,0 +1,6 @@
+# Runtime dependencies:
+# - Tkinter is bundled with standard Python on Windows.
+#
+# Build dependencies (optional):
+pyinstaller
+
